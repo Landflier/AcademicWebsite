@@ -1,0 +1,93 @@
+{{- /*
+  Creative toys: draws the toy collection from the page bundle's toys.yaml.
+
+  Usage in the page's index.md:
+    {{< creative-toys >}}          the sections, the age overview and the toy cards
+    {{< creative-toys credits >}}  the "Image credits and notes" block
+
+  Each toy needs an image at img/<id>.jpg in the bundle. See toys.yaml for the fields.
+*/ -}}
+{{- $data := (.Page.Resources.Get "toys.yaml").Content | transform.Unmarshal -}}
+{{- $fields := dict -}}
+{{- range $data.fields }}{{ $fields = merge $fields (dict .key .) }}{{ end -}}
+
+{{- if eq (.Get 0) "credits" -}}
+<div class="toys">
+<details class="toys-credits"><summary>Image credits and notes</summary>
+<ul>
+{{- range $data.sections }}{{ range .groups }}{{ range $toy := .toys }}{{ with $toy.credit }}
+<li>{{ or $toy.short $toy.name }}: {{ .text }}{{ with .url }} (<a href="{{ . }}" target="_blank" rel="noopener">source</a>){{ end }}</li>
+{{- end }}{{ end }}{{ end }}{{ end }}
+</ul>
+<p>{{ $data.credits_note }}</p>
+</details>
+</div>
+
+{{- else -}}
+<link rel="stylesheet" href="{{ "css/creative-toys.css" | relURL }}">
+<div class="toys">
+{{- range $section := $data.sections }}
+<section class="{{ if $section.age_overview }}toys-classics{{ else }}toys-group toys-makers{{ end }}" id="{{ $section.id }}">
+<h2 class="toys-section-title{{ if $section.age_overview }} toys-overview-head{{ end }}">{{ $section.title }}</h2>
+{{- with $section.intro }}
+<p class="toys-intro">{{ . }}</p>
+{{- end }}
+
+{{- if $section.age_overview }}
+<nav class="toys-overview" aria-label="Age bands">
+{{- range $i, $band := $section.groups }}
+<a class="toys-overview-item toys-overview-{{ $i }}" href="#{{ $band.id }}"><span class="toys-overview-ages">{{ $band.ages }}</span><span class="toys-overview-title">{{ $band.title }}</span><ul>
+{{- range $band.toys }}<li><span class="toys-dot" style="--c:{{ (index $fields .field).color | safeCSS }}"></span>{{ or .short .name }}</li>{{ end -}}
+</ul></a>
+{{- end }}
+</nav>
+<ul class="toys-legend">
+{{- range $data.fields }}<li><span class="toys-dot" style="--c:{{ .color | safeCSS }}"></span>{{ .label }}</li>{{ end -}}
+</ul>
+{{- end }}
+
+{{- range $group := $section.groups }}
+{{- if $group.ages }}
+<section class="toys-group" id="{{ $group.id }}">
+<h2 class="toys-section-title"><span class="toys-age-label">Ages {{ $group.ages }}</span> {{ $group.title }}</h2>
+<p class="toys-intro">{{ $group.intro }}</p>
+{{- else }}
+<h3 class="toys-group-title">{{ $group.title }}</h3>
+{{- end }}
+<div class="toys-grid">
+{{- range $toy := $group.toys }}
+{{- $f := index $fields $toy.field }}
+{{- $from := float (index $toy.ages 0) }}{{ $to := float (index $toy.ages 1) }}
+{{- /* Age label: under 1 year in months, else whole years with an optional ½. 99 means "adults too". */ -}}
+{{- $parts := slice }}
+{{- range $x := slice $from $to }}
+  {{- if lt $x 1.0 }}{{ $parts = $parts | append (printf "%d mo" (int (math.Round (mul $x 12)))) }}
+  {{- else }}{{ $s := string (int (math.Floor $x)) }}{{ if ge (sub $x (math.Floor $x)) 0.5 }}{{ $s = print $s "½" }}{{ end }}{{ $parts = $parts | append $s }}{{ end }}
+{{- end }}
+{{- $label := printf "about %s–%s yrs" (index $parts 0) (index $parts 1) }}
+{{- if ge $to 99.0 }}{{ $label = printf "%s+ yrs, adults too" (index $parts 0) }}{{ end }}
+{{- $left := div (mul $from 100) 12 }}
+{{- $right := div (mul (math.Min $to 12.0) 100) 12 }}
+<article class="toys-card" id="toy-{{ $toy.id }}">
+<div class="toys-pic"><img src="img/{{ $toy.id }}.jpg" alt="{{ $toy.name }}" loading="lazy"></div>
+<div class="toys-body">
+<span class="toys-field" style="--c:{{ $f.color | safeCSS }}">{{ $f.label }}</span>
+<h3 class="toys-name">{{ $toy.name }}</h3>
+<p class="toys-maker">{{ $toy.maker }}</p>
+<p class="toys-text">{{ $toy.text }}</p>
+<div class="toys-use" title="Useful range on a 0–12 scale"><span class="toys-track"><span class="toys-fill{{ if gt $to 12.0 }} toys-more{{ end }}" style="left:{{ printf "%.1f" $left }}%;width:{{ printf "%.1f" (sub $right $left) }}%"></span></span><span class="toys-uselabel">{{ $label }}</span></div>
+<div class="toys-links">
+{{- range $i, $l := $toy.links }}<a class="toys-btn{{ if $i }} toys-alt{{ end }}" href="{{ $l.url }}" target="_blank" rel="noopener">{{ $l.label }} ↗</a>{{ end -}}
+</div>
+</div>
+</article>
+{{- end }}
+</div>
+{{- if $group.ages }}
+</section>
+{{- end }}
+{{- end }}
+</section>
+{{- end }}
+</div>
+{{- end -}}

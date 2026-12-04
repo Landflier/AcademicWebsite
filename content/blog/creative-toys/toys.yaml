@@ -1,0 +1,734 @@
+# Creative toys: the data behind the {{< creative-toys >}} shortcode.
+# Each toy needs an image at img/<id>.jpg. Ages are [from, to]; 99 means "adults too".
+# The first link is the main button. A toy's field is one of the keys under fields.
+
+fields:
+- key: move
+  label: Body & movement
+  color: '#1f9e89'
+- key: build
+  label: Building & space
+  color: '#b5651d'
+- key: art
+  label: Art
+  color: '#e8b10e'
+- key: music
+  label: Music
+  color: '#2459c6'
+- key: words
+  label: Words & stories
+  color: '#c2185b'
+- key: number
+  label: Number & logic
+  color: '#d62828'
+- key: code
+  label: Code & machines
+  color: '#222222'
+- key: science
+  label: Science & nature
+  color: '#2e7d32'
+- key: play
+  label: Playing together
+  color: '#7b4fa0'
+sections:
+- id: independent-makers
+  title: From independent makers
+  intro: 'The classics by age further down are well known. This section shows the other half: toys from small workshops, university labs, volunteer projects and one-person studios. Big toy shops rarely sell them. Most of them ask the child to build, draw, print, weave or compose something of their own. The groups are by kind, not by age. The bar under each toy shows roughly which ages it suits.'
+  groups:
+  - title: Building and construction
+    toys:
+    - id: bilibo
+      name: Bilibo
+      maker: Moluk
+      field: move
+      ages: [2, 7]
+      text: A plastic shell with no instructions. Children rock and spin in it, hide under it, sit on it and carry things in it, indoors and outdoors. On different days it is a seat, a boat, a helmet or a turtle shell.
+      links:
+      - label: At The Therapy Store
+        url: https://www.thetherapystore.com.au/product/bilibo/
+      - label: Moluk site
+        url: https://www.moluk.com/bilibo
+      credit:
+        text: 'Image: Alex Hochstrasser / Frau R, CC BY-SA 3.0, via Wikimedia Commons'
+        url: https://commons.wikimedia.org/wiki/File:Bilibo_red.jpg
+    - id: rigamajig
+      name: Rigamajig Basic Builder
+      short: Rigamajig
+      maker: Designed by Cas Holman · Brooklyn, USA
+      field: build
+      ages: [3, 10]
+      text: Child-sized building with wooden planks, nylon nuts and bolts, wheels, pulleys and ropes, designed by Cas Holman. The Basic Builder has more than 260 parts and is for schools and museums. Rigamajig Jr. is the home size.
+      links:
+      - label: Maker’s page
+        url: https://www.rigamajig.com/shop/rigamajig-basic-builder/
+      - label: Rigamajig Jr. (home size)
+        url: https://www.rigamajig.com/product-category/rigamajig-jr/
+      credit:
+        text: 'Image: Rigamajig'
+        url: https://www.rigamajig.com/shop/rigamajig-basic-builder/
+    - id: polydron
+      name: Original Polydron Basic Set
+      short: Polydron
+      maker: Polydron, UK
+      field: number
+      ages: [4, 11]
+      text: Flat triangles, squares and pentagons click together at hinged edges and fold into solids. A child can hold a net in one hand and the finished solid in the other. The basic set has 164 pieces and an activity booklet.
+      links:
+      - label: Maker’s shop
+        url: https://www.polydron.co.uk/construction/polydron-basic-set.html
+      credit:
+        text: 'Image: Polydron'
+        url: https://www.polydron.co.uk/construction/polydron-basic-set.html
+    - id: cuboro
+      name: Cuboro Standard 32
+      short: Cuboro
+      maker: Cuboro, Switzerland
+      field: build
+      ages: [5, 99]
+      text: Beech-wood cubes, 5 cm on each side, with channels on top and tunnels inside. The child stacks them into a marble run of their own design. The hidden tunnels make each layout a puzzle in three dimensions. This set has 32 cubes and 5 marbles.
+      links:
+      - label: At The Wooden Wagon
+        url: https://www.thewoodenwagon.com/woodentoy/CCU203.html
+      - label: Cuboro site
+        url: https://cuboro.ch/en/
+      credit:
+        text: 'Photo: Adrian Michael, CC BY 3.0, via Wikimedia Commons'
+        url: https://commons.wikimedia.org/wiki/File:Cuboro_Bahn1.JPG
+    - id: makedo
+      name: Makedo Discover kit
+      short: Makedo
+      maker: Makedo, Australia
+      field: build
+      ages: [5, 12]
+      text: A safe saw, a fold roller and plastic screws that join layers of corrugated cardboard. With them, children turn old boxes into large models of their own design. The box of the 126-piece Discover kit opens into a toolbox.
+      links:
+      - label: At Core Electronics
+        url: https://core-electronics.com.au/makedo-discover-2021.html
+      - label: Makedo site
+        url: https://www.make.do/
+      credit:
+        text: 'Image: Makedo, via Core Electronics'
+        url: https://core-electronics.com.au/makedo-discover-2021.html
+    - id: strawbees
+      name: Strawbees STEAM Starter Kit
+      short: Strawbees
+      maker: Strawbees
+      field: build
+      ages: [6, 12]
+      text: Plastic connectors with one, two, three or five legs join precut straws into towers, cranes and moving arms. The models are light, and they are fast to build and to separate again. Free lesson plans are online. This kit has 230 pieces and five straw lengths.
+      links:
+      - label: At Midwest Technology
+        url: https://www.midwesttechnology.com/strawbees-steam-starter-kit/
+      - label: Strawbees site
+        url: https://strawbees.com/
+      credit:
+        text: 'Image: Strawbees, via Midwest Technology Products'
+        url: https://www.midwesttechnology.com/strawbees-steam-starter-kit/
+    - id: zometool
+      name: Zometool Creator 1
+      short: Zometool
+      maker: Zometool, Colorado, USA
+      field: number
+      ages: [6, 99]
+      text: Coloured struts snap into white connector balls, and each strut shape fits only one kind of hole. Children start with stars and pyramids and continue to domes, crystal lattices and regular solids. Creator 1 has 246 pieces and a printed guide.
+      links:
+      - label: Maker’s shop
+        url: https://www.zometool.com/shop/creator-1-geometry-building-kit
+      credit:
+        text: 'Photo: Carsten Steger, CC BY-SA 4.0, via Wikimedia Commons'
+        url: https://commons.wikimedia.org/wiki/File:Zometool_8-cell_model,_cell-first_projection.jpg
+  - title: Paper, print and thread
+    toys:
+    - id: muirlaws
+      name: The Laws Guide to Nature Drawing and Journaling
+      short: Nature journaling
+      maker: John Muir Laws · Heyday Books, Berkeley
+      field: science
+      ages: [8, 99]
+      text: A naturalist's guide to drawing what you see outside and keeping a nature journal. It has dozens of step-by-step exercises on plants, birds, insects and skies. Laws also gives free online lessons and weekly workshops for children and adults.
+      links:
+      - label: The book
+        url: https://johnmuirlaws.com/product/the-laws-guide-to-nature-drawing-and-journaling/
+      - label: Free lessons
+        url: https://johnmuirlaws.com/nature-journaling-starting-growing/
+      credit:
+        text: 'Image: John Muir Laws / Heyday (book cover)'
+        url: https://johnmuirlaws.com/product/the-laws-guide-to-nature-drawing-and-journaling/
+    - id: ashford
+      name: Ashford SampleIt Loom, 25 cm
+      short: Weaving loom
+      maker: Ashford, New Zealand
+      field: art
+      ages: [8, 99]
+      text: A small loom in silver beech that weaves cloth 25 cm wide. The child chooses the yarns and colours and decides the pattern row by row. Ashford calls it the perfect classroom loom. It comes with a step-by-step booklet and two shuttles. Ashford gives no age.
+      links:
+      - label: At The Handweavers Studio
+        url: https://www.handweavers.co.uk/sampleit-loom-ashford-1025cm.ir
+      - label: Ashford site
+        url: https://www.ashford.co.nz/
+      credit:
+        text: 'Image: The Handweavers Studio'
+        url: https://www.handweavers.co.uk/sampleit-loom-ashford-1025cm.ir
+    - id: essdee
+      name: Essdee Block Printing Essentials Kit
+      short: Lino printing
+      maker: Essdee, UK
+      field: art
+      ages: [9, 99]
+      text: Draw a picture, carve it into a soft block, roll ink over it and print it by hand. The kit has two SoftCut blocks, a safety cutter, two standard cutters, a roller, a baren and black ink. Essdee gives no age. The cutters are sharp, so carve away from your hand and keep an adult near.
+      links:
+      - label: At Cass Art
+        url: https://www.cassart.co.uk/essdee-lino-block-printing-essentials-set--c
+      - label: Essdee site
+        url: https://www.essdee.co.uk/
+      credit:
+        text: 'Image: Essdee'
+        url: https://www.essdee.co.uk/product/essdee-block-printing-essentials-kit/
+    - id: automata
+      name: Skiing Sheep card automaton kit
+      short: Card automata
+      maker: Cabaret Mechanical Theatre, UK · designed by Keith Newstead
+      field: build
+      ages: [10, 99]
+      text: 'Cut out three printed card sheets, glue the pieces together, then turn the handle to make the sheep ski. It is a first paper automaton: a small machine that moves when you turn a handle. You need glue, scissors and a craft knife.'
+      links:
+      - label: Maker’s shop
+        url: https://cabaret.co.uk/product/skiing-sheep-card-kit/
+      credit:
+        text: 'Image: Cabaret Mechanical Theatre'
+        url: https://cabaret.co.uk/product/skiing-sheep-card-kit/
+  - title: Electronics
+    toys:
+    - id: chibitronics
+      name: Circuit Sticker Sketchbook
+      short: Circuit stickers
+      maker: Chibitronics
+      field: art
+      ages: [7, 99]
+      text: LED lights on peel-and-stick stickers. They glow when they sit on a conductive path, so a circuit can be part of a picture or a card. The award-winning sketchbook teaches simple circuits, parallel circuits and home-made switches.
+      links:
+      - label: Chibitronics shop
+        url: https://shop.chibitronics.com/collections/getting-started/products/sketchbook
+      credit:
+        text: 'Image: Chibitronics'
+        url: https://www.chibitronics.com/about-our-products/
+    - id: crazycircuits
+      name: Crazy Circuits Starter Kit
+      short: Crazy Circuits
+      maker: Brown Dog Gadgets, Wisconsin, USA
+      field: code
+      ages: [7, 14]
+      text: Electronic parts on boards that fit LEGO and similar bricks. Conductive tape and thread connect them, so the circuit becomes part of a brick model. The sewable parts let children continue to projects in fabric.
+      links:
+      - label: At RobotShop
+        url: https://uk.robotshop.com/products/crazy-circuits-starter-kit
+      - label: Brown Dog Gadgets
+        url: https://browndoggadgets.com/collections/crazy-circuits-kits-and-parts
+      credit:
+        text: 'Image: Brown Dog Gadgets'
+        url: https://learn.browndoggadgets.com/Guide/Crazy+Circuits+-+How+to+Make+Basic+Circuits/353
+    - id: circuitscribe
+      name: Circuit Scribe conductive ink pen
+      short: Circuit Scribe
+      maker: Electroninks
+      field: code
+      ages: [8, 99]
+      text: A pen that draws with conductive ink. A line on paper carries current to light an LED. The circuit is a drawing, and a mistake costs one sheet of paper. SparkFun no longer sells it, so check the maker's store or a school supplier.
+      links:
+      - label: Circuit Scribe store
+        url: https://circuitscribe.com/
+      - label: 10-pack at Flinn Scientific
+        url: https://www.flinnsci.com/circuit-scribe-pen-pkg.-of-10/ap9699
+      credit:
+        text: 'Image: SparkFun Electronics'
+        url: https://www.sparkfun.com/circuit-scribe-conductive-ink-pen.html
+  - title: Music
+    toys:
+    - id: dato
+      name: Dato DUO
+      maker: Dato, Utrecht, Netherlands
+      field: music
+      ages: [3, 99]
+      text: A synthesiser for two players at the same time. One side makes sounds and changes them with filters and drum pads. The other side runs an eight-step sequencer on a pentatonic keyboard. Two parents designed it for children aged 3 to 99, and the company assembles it by hand in Utrecht.
+      links:
+      - label: Maker’s shop
+        url: https://dato.mu/duo
+      credit:
+        text: 'Image: 1904.CC, CC BY 4.0, via Wikimedia Commons'
+        url: https://commons.wikimedia.org/wiki/File:Dato_DUO_Synthesizer_at_SMEM_Playroom.jpg
+    - id: musicbox
+      name: Make Your Own Music Box Kit
+      short: Music box kit
+      maker: Kikkerland
+      field: music
+      ages: [6, 99]
+      text: Punch holes in a paper strip, put the strip through the mechanism and turn the crank. The strip then plays as a tune. Children can see their music and correct it by hand. The kit has a hole punch and paper strips.
+      links:
+      - label: At The Toy Store
+        url: https://www.thetoystoreonline.com/music-box-set.html
+      - label: Kikkerland
+        url: https://kikkerland.com/
+      credit:
+        text: 'Image: Kikkerland, via The Toy Store'
+        url: https://www.thetoystoreonline.com/music-box-set.html
+    - id: lyre
+      name: Choroi Kinderharfe, maple
+      short: Children’s lyre
+      maker: Choroi, Filderstadt, Germany
+      field: music
+      ages: [6, 10]
+      text: A small pentatonic harp, cut from one piece of maple. It has seven strings and no closed sound box. All combinations of strings sound good together. The maker suggests it as a first string instrument from about age 6 or 7. Auris in Sweden makes a similar one.
+      links:
+      - label: Maker’s page
+        url: https://www.choroi.org/produkt/kinderharfe-ahorn/
+      - label: At Thomann
+        url: https://www.thomann.co.uk/choroi_childrens_harp_maple.htm
+      credit:
+        text: 'Image: Choroi'
+        url: https://www.choroi.org/produkt/kinderharfe-ahorn/
+    - id: kastle
+      name: Bastl Kastle
+      maker: Bastl Instruments, Czech Republic
+      field: music
+      ages: [10, 99]
+      text: A pocket-sized modular synthesiser. Connect its points with patch cables, and the sound changes. Children can hear each change and then explain it. It is open source, and you can reprogram it with Arduino. Bastl no longer makes the original. Bastl now sells the Kastle 2 range, which includes the Kastle 2 Alchemist.
+      links:
+      - label: Original Kastle (retired)
+        url: https://bastl-instruments.com/instruments/kastle
+      - label: Kastle 2 Alchemist
+        url: https://shop.bastl-instruments.com/desktop/kastle-2-alchemist.html
+      credit:
+        text: 'Image: Bastl Instruments'
+        url: https://bastl-instruments.com/instruments/kastle
+  - title: Software and games
+    toys:
+    - id: gcompris
+      name: GCompris
+      maker: KDE community · free and open source
+      field: code
+      ages: [2, 10]
+      text: More than 100 short activities for ages 2 to 10. They go from first mouse clicks to reading, arithmetic, telling the time, chess and a working canal lock. Volunteers in the KDE community make it. It is free and open source, for Windows, Linux and Android.
+      links:
+      - label: Download
+        url: https://gcompris.net/downloads-en.html
+      credit:
+        text: 'Screenshot: GCompris / KDE, gcompris.net (site content CC BY-SA 4.0)'
+        url: https://gcompris.net/index-en.html
+    - id: tuxpaint
+      name: Tux Paint
+      maker: Volunteers led by Bill Kendrick · free and open source
+      field: art
+      ages: [3, 12]
+      text: A drawing program for ages 3 to 12. It has big buttons, a cartoon penguin as a guide and a sound for each tool. It is free, open source and has no advertising. It runs on Windows, macOS, Linux, Android and Chromebooks.
+      links:
+      - label: Download
+        url: https://tuxpaint.org/download/
+      credit:
+        text: 'Screenshot: Tux4Kids Developers, GPL, via Wikimedia Commons'
+        url: https://commons.wikimedia.org/wiki/File:Tux_Paint_1_Main_page.png
+    - id: turtleart
+      name: TurtleArt
+      maker: Artemis Papert and Brian Silverman
+      field: art
+      ages: [7, 99]
+      text: Join puzzle-shaped blocks to steer a turtle that draws, in the tradition of the Logo language. Simple programs make detailed pictures, and the child learns angles and repetition on the way. There is no public download. The makers send a copy if you email them.
+      links:
+      - label: TurtleArt site
+        url: https://turtleart.org/
+      - label: At the Logo Foundation
+        url: https://el.media.mit.edu/logo-foundation/services/ta.html
+      credit:
+        text: 'Screenshot: TurtleArt, turtleart.org'
+        url: https://turtleart.org/programming/index.html
+    - id: musicblocks
+      name: Music Blocks
+      maker: Sugar Labs · free and open source
+      field: music
+      ages: [7, 99]
+      text: Visual programming for music. Arrange coloured blocks into melodies and rhythms, and then into small interactive pieces. Sugar Labs made it to explore musical and mathematical ideas together. Children hear patterns and repeats as well as see them. It runs in the browser.
+      links:
+      - label: Open in browser
+        url: https://musicblocks.sugarlabs.org/
+      credit:
+        text: 'Screenshot: Devin Ulibarri, CC BY-SA 4.0, via Wikimedia Commons'
+        url: https://commons.wikimedia.org/wiki/File:Virtual_WhiteBoard_Music_Blocks.png
+    - id: algodoo
+      name: Algodoo
+      maker: Algoryx Simulation, Sweden · free
+      field: science
+      ages: [7, 99]
+      text: A 2D physics sandbox. Draw boxes, gears, ropes, springs, motors, water and lenses, then press play and see what they do. It is free for Windows and Mac. A shared library has more than 50,000 scenes to open and change.
+      links:
+      - label: Algodoo site
+        url: https://www.algodoo.com/
+      - label: Free download
+        url: https://www.algodoo.com/download/
+      credit:
+        text: 'Image: Algoryx (Algodoo screenshot)'
+        url: https://www.algodoo.com/what-is-it/
+    - id: bitsy
+      name: Bitsy
+      maker: Adam Le Doux · free, in the browser
+      field: words
+      ages: [8, 99]
+      text: A small editor for small games. Draw a few pixel rooms and add characters who talk. The result is a short story that anyone can play in a browser. One developer has kept it free and active for ten years.
+      links:
+      - label: Open Bitsy
+        url: https://make.bitsy.org/
+      - label: On itch.io
+        url: https://ledoux.itch.io/bitsy
+      credit:
+        text: 'Image: Adam Le Doux (Bitsy itch.io page)'
+        url: https://ledoux.itch.io/bitsy
+    - id: phyphox
+      name: phyphox
+      maker: RWTH Aachen University, Germany · free app
+      field: science
+      ages: [9, 99]
+      text: It turns the sensors in a phone into a physics lab. Children can time a pendulum with the accelerometer or measure the Doppler effect with the microphone. A web editor lets them design their own experiments. It is free on Android and iOS.
+      links:
+      - label: Download
+        url: https://phyphox.org/download/
+      credit:
+        text: 'Photo: phyphox / RWTH Aachen University (phyphox.org)'
+        url: https://phyphox.org/
+    - id: turtlestitch
+      name: TurtleStitch
+      maker: OSEDA association · free and open source
+      field: code
+      ages: [9, 99]
+      text: Write a short program in the browser, and an embroidery machine stitches the pattern that it draws. It uses Snap! and needs no programming experience at the start. The result is a thing that you can wear or put on a wall.
+      links:
+      - label: Open TurtleStitch
+        url: https://www.turtlestitch.org/
+      credit:
+        text: 'Image: Tina Hochkogler & Andrea Mayr-Stalder, CC BY 4.0, via Wikimedia Commons'
+        url: https://commons.wikimedia.org/wiki/File:Turtlestitch,_code,_draw_stitch.png
+    - id: polybridge
+      name: Poly Bridge 3
+      maker: Dry Cactus, New Zealand · paid game
+      field: build
+      ages: [9, 99]
+      text: Design a bridge, send vehicles across it, and see where it bends and breaks. The studio says that its aim is to inspire engineering creativity. It gives schools an education version free of charge.
+      links:
+      - label: On Steam
+        url: https://store.steampowered.com/app/1850160/Poly_Bridge_3/
+      - label: Dry Cactus
+        url: https://www.drycactus.com/
+      credit:
+        text: 'Image: Dry Cactus (Steam header)'
+        url: https://store.steampowered.com/app/1850160/Poly_Bridge_3/
+    - id: hedy
+      name: Hedy
+      maker: Hedy Foundation, Netherlands · created by Felienne Hermans
+      field: code
+      ages: [10, 99]
+      text: Real text programming in Python, taught one rule at a time. Each level adds a little syntax, until the code looks like ordinary Python. It is for classrooms and children from 10, in 47 languages. It runs in the browser.
+      links:
+      - label: Try Hedy
+        url: https://hedy.org/
+      credit:
+        text: 'Illustration: Hedy (hedy.org)'
+        url: https://hedy.org/
+    - id: twine
+      name: Twine
+      maker: Created by Chris Klimas · free and open source
+      field: words
+      ages: [10, 99]
+      text: Write a story as linked passages, so that readers choose where it goes. You need no code to start. Variables and logic are available when the writer wants them. It is free and open source, runs in the browser or as a desktop app, and makes a web page.
+      links:
+      - label: Twine site
+        url: https://twinery.org/
+      - label: Use in your browser
+        url: https://twinery.org/2
+      credit:
+        text: 'Logo: Chris Klimas, public domain, via Wikimedia Commons'
+        url: https://commons.wikimedia.org/wiki/File:Twine_vector_logo.svg
+- id: classics-by-age
+  title: Classics by age
+  age_overview: true
+  groups:
+  - id: age-0-3
+    ages: 0–3
+    title: Senses, hands and first rules
+    intro: Few things, sturdy and open-ended. At this age a child is learning their own body, cause and effect, and that other people take turns too. Leave each new thing out for weeks before adding another.
+    toys:
+    - id: pikler
+      name: Foldable climbing triangle
+      short: Pikler triangle
+      maker: KateHaa, Latvia (one of many good makers)
+      field: move
+      ages: [0.7, 4]
+      text: A folding wooden climbing frame based on the work of Hungarian paediatrician Emmi Pikler. Toddlers climb only when they are ready, learn to judge their own risk, and build balance without an adult lifting them into place.
+      links:
+      - label: KateHaa shop
+        url: https://www.katehaa.com/en-eu/products/climbing-triangle
+      credit:
+        text: 'Image: KateHaa'
+        url: https://www.katehaa.com/en-eu/products/climbing-triangle
+    - id: rainbow
+      name: Large Rainbow, 12 pieces
+      short: Grimm's rainbow
+      maker: Grimm's Spiel und Holz Design, Germany
+      field: build
+      ages: [1, 8]
+      text: Twelve nested arches. It is a tunnel, a cradle, a bridge, a fence for animals and a lesson in colour order and size, and it never tells the child which one. Rarely put away before school age.
+      links:
+      - label: Grimm's site
+        url: https://www.grimms.eu/en/
+      - label: At waldorfshop.eu
+        url: https://www.waldorfshop.eu/en/building-blocks/grimm-s-big-rainbow_9749700_1171
+      credit:
+        text: 'Image: Grimm''s product photo via waldorfshop.eu'
+        url: https://www.waldorfshop.eu/en/building-blocks/grimm-s-big-rainbow_9749700_1171
+    - id: crayons
+      name: Stockmar wax blocks
+      short: Beeswax block crayons
+      maker: Stockmar, Germany (sold through shops)
+      field: art
+      ages: [2, 7]
+      text: Beeswax blocks a small fist can grip. They lay down broad fields of colour rather than thin lines, and colours glaze over each other, so mixing happens on the paper where the child can see it. Sold as 3+, so younger toddlers use them with an adult at the table.
+      links:
+      - label: Stockmar range
+        url: https://www.stockmar.de/en/product-worlds/wax-crayons/
+      - label: 8-colour tin at waldorfshop.eu
+        url: https://www.waldorfshop.eu/en/p/stockmar-wax-crayon-blocks-8-colours-standard_8503400_2154
+      credit:
+        text: 'Image: © Stockmar, via waldorfshop.eu'
+        url: https://www.waldorfshop.eu/en/p/stockmar-wax-crayon-blocks-8-colours-standard_8503400_2154
+    - id: orchard
+      name: First Orchard
+      maker: HABA, Germany
+      field: play
+      ages: [2, 4]
+      text: 'Roll the colour die, pick a chunky wooden fruit, and fill the baskets before the raven reaches the orchard. Everyone wins or loses together: a first lesson in turns, colours, counting and shared goals.'
+      links:
+      - label: HABA shop
+        url: https://www.haba-play.com/en-de/p/my-very-first-games-first-orchard--1004655
+      credit:
+        text: 'Image: HABA'
+        url: https://www.haba-play.com/en-de/p/my-very-first-games-first-orchard--1004655
+    - id: pressHere
+      name: Press Here
+      maker: Hervé Tullet · Chronicle Books · ISBN 978-0-8118-7954-5
+      field: words
+      ages: [2, 5]
+      text: 'A picture book that behaves like a toy: press the yellow dot, shake the book, tilt it, and the next page appears to answer. Children learn that books respond to them, which is the start of reading for pleasure.'
+      links:
+      - label: Chronicle Books
+        url: https://www.chroniclebooks.com/
+      credit:
+        text: 'Cover: Chronicle Books'
+  - id: age-3-6
+    ages: 3–6
+    title: Building, counting, making sounds
+    intro: The core Froebel years. Symbolic play takes off, and materials with exact proportions let a child discover number, balance and pattern with their hands before any of it is taught.
+    toys:
+    - id: unitblocks
+      name: Unit Blocks, Preschool Set
+      short: Unit blocks
+      maker: Community Playthings
+      field: build
+      ages: [2, 11]
+      text: 'Caroline Pratt''s unit system from 1913: every block is a half, double or quadruple of one 1⅜ × 2¾ × 5½ inch unit, so building is also fractions, measurement and balance. Solid maple, and it outlives childhoods.'
+      links:
+      - label: Maker’s page
+        url: https://www.communityplaythings.com/products/play/block-play/unit-blocks/preschool-set-unit-blocks
+      credit:
+        text: 'Image: Community Playthings'
+        url: https://www.communityplaythings.com/products/play/block-play/unit-blocks/preschool-set-unit-blocks
+    - id: cuisenaire
+      name: Cuisenaire rods, international set
+      short: Cuisenaire rods
+      maker: Educational Solutions (UK) Ltd / The Cuisenaire Company (UK)
+      field: number
+      ages: [4, 10]
+      text: Ten rods, 1 to 10 cm, each length its own colour. Laying a red and a light-green rod against a yellow one shows 2 + 3 = 5 without a word; fractions, ratios and even early algebra follow the same way.
+      links:
+      - label: Maker’s page
+        url: https://cuisenaire.co.uk/product/international-set-plastic-cuisenaire-rods/
+      credit:
+        text: 'Photo: Celcom at en.wikipedia, CC BY 3.0, via Wikimedia Commons'
+        url: https://commons.wikimedia.org/wiki/File:Cuisenaire-Rods.jpg
+    - id: glockenspiel
+      name: Soprano glockenspiel SGd
+      short: Orff glockenspiel
+      maker: Studio 49 (Gräfelfing, Germany)
+      field: music
+      ages: [3, 10]
+      text: An Orff instrument with removable bars. Take off the F and B and a pentatonic scale remains in which every combination sounds good, so a child can improvise from day one on an instrument with a real tone.
+      links:
+      - label: Maker’s page
+        url: https://studio49.de/en/shop/sgd-soprano-glockenspiel-series-2000-german-incl-2-mallets-s-1-1816
+      - label: Also at thomannmusic.com
+        url: https://www.thomannmusic.com/studio_49_sgd_sopran_glockenspiel.htm
+      credit:
+        text: 'Image: Studio 49'
+        url: https://studio49.de/en/shop/sgd-soprano-glockenspiel-series-2000-german-incl-2-mallets-s-1-1816
+    - id: cubetto
+      name: Cubetto+ coding robot
+      short: Cubetto
+      maker: Primo Toys
+      field: code
+      ages: [3, 6]
+      text: 'A wooden robot programmed by placing coloured blocks in a board: forward, left, right and a ‘function’ line. Sequencing, loops and debugging, learned before reading and without a screen.'
+      links:
+      - label: Maker’s page
+        url: https://primotoys.com/shop/cubetto-plus-playset/
+      credit:
+        text: 'Image: Primo Toys ltd, CC BY-SA 4.0, via Wikimedia Commons'
+        url: https://commons.wikimedia.org/wiki/File:Cubetto.webp
+    - id: balancebike
+      name: woom GO 1 balance bike
+      short: Balance bike
+      maker: woom, Vienna
+      field: move
+      ages: [1.5, 5]
+      text: Balance first, pedals later. Children push along with their feet, learn to lean and steer, and most move straight to a pedal bike without training wheels. woom 1 suits roughly 1½–3½ years; the 1 PLUS is the next size up.
+      links:
+      - label: Maker’s page
+        url: https://woom.com/en_INT/balance-bikes/go-1
+      - label: Larger GO 1 PLUS (3+)
+        url: https://woom.com/en_INT/balance-bikes/go-1-plus
+      credit:
+        text: 'Image: woom'
+        url: https://woom.com/en_INT/balance-bikes/go-1?variant=woom-red
+  - id: age-6-9
+    ages: 6–9
+    title: Rules, patterns and real instruments
+    intro: 'Children now enjoy rules, precision and tools that adults use too. Pick materials with depth: a good set at seven is still being used at twelve.'
+    toys:
+    - id: anker
+      name: Anchor Stone Blocks, basic box No. 4
+      short: Anchor Stone Blocks
+      maker: Ankerstein, Rudolstadt, Germany (German-language shop)
+      field: build
+      ages: [4, 99]
+      text: Blocks of sand, chalk and linseed oil, made in Rudolstadt since the 1880s from a design by the Lilienthal brothers and influenced by Froebel. Heavy, precise and quiet; numbered sets combine, with plans that grow harder.
+      links:
+      - label: Maker’s page
+        url: https://anker-bausteine.de/grundkasten-nr.-4/0058850
+      credit:
+        text: 'Photo: Gryffindor, CC BY-SA 4.0, via Wikimedia Commons'
+        url: https://commons.wikimedia.org/wiki/File:Anker_Steinbaukasten_4_001.JPG
+    - id: set
+      name: SET
+      maker: PlayMonster · designed by Marsha Falco
+      field: number
+      ages: [6, 99]
+      text: 81 cards with four features each. Find three cards where every feature is either all the same or all different. Pure pattern recognition and logic, short to explain, and children regularly beat adults.
+      links:
+      - label: Maker’s page
+        url: https://playmonster.com/product/set/
+      credit:
+        text: 'Image: Miles at English Wikipedia, public domain, via Wikimedia Commons'
+        url: https://commons.wikimedia.org/wiki/File:Set-game-cards.png
+    - id: snapcircuits
+      name: Snap Circuits Jr. SC-100
+      short: Snap Circuits Jr.
+      maker: Elenco
+      field: code
+      ages: [8, 14]
+      text: 'Real components that snap onto a grid: switches, lamps, a motor, a speaker, an integrated circuit. The parts are printed with their schematic symbols, so after 100 projects a child can read a circuit diagram. Rated 8+; some retailers now call it ‘Explorer’.'
+      links:
+      - label: Maker’s page
+        url: https://www.elenco.com/snapcircuits/
+      credit:
+        text: 'Image: Elenco'
+        url: https://www.elenco.com/snapcircuits/
+    - id: foldscope
+      name: Foldscope paper microscope
+      short: Foldscope
+      maker: Foldscope Instruments · invented at Stanford
+      field: science
+      ages: [6, 99]
+      text: A folding paper microscope from Manu Prakash's lab at Stanford. Cheap and sturdy enough to take outdoors, it shows cells, pollen and pond life, and turns a walk into fieldwork.
+      links:
+      - label: Maker’s page
+        url: https://foldscope.com/
+      credit:
+        text: 'Photo: Sockenpaket, CC BY-SA 4.0, via Wikimedia Commons'
+        url: https://commons.wikimedia.org/wiki/File:Aufgebautes_Foldscope.jpg
+    - id: spirograph
+      name: Spirograph Design Set
+      short: Spirograph
+      maker: PlayMonster, under licence from Hasbro
+      field: art
+      ages: [8, 99]
+      text: 'Toothed wheels roll inside rings and trace looping curves. It is art made from ratios: change the wheel, count the points of the figure, and the arithmetic of common factors becomes visible.'
+      links:
+      - label: Maker’s page
+        url: https://playmonster.com/product/spirograph-design-set-tin/
+      credit:
+        text: 'Photo: Multicherry, CC BY-SA 3.0, via Wikimedia Commons'
+        url: https://commons.wikimedia.org/wiki/File:Spirograph_set_(UK_Palitoy_early_1980s)_(ii)_(perspective_fixed).jpg
+  - id: age-9-12
+    ages: 9–12
+    title: Systems and mastery
+    intro: Now children can hold a whole system in their head. These pieces reward hours of practice, and most of them are played by adults as well.
+    toys:
+    - id: turingtumble
+      name: Turing Tumble
+      maker: Upper Story
+      field: code
+      ages: [8, 99]
+      text: A computer powered by marbles. Placing bits, gears and crossovers to solve the puzzles in its comic-book story, children build logic gates, binary counters and registers they can watch working.
+      links:
+      - label: Maker’s page
+        url: https://upperstory.com/turingtumble/
+      credit:
+        text: 'Photo: Pgboswell, CC BY-SA 4.0, via Wikimedia Commons'
+        url: https://commons.wikimedia.org/wiki/File:Turing_Tumble_game_board.jpg
+    - id: chemistry
+      name: CHEM C2000 chemistry set
+      short: Chemistry set
+      maker: Thames & Kosmos (Kosmos, Germany)
+      field: science
+      ages: [11, 99]
+      text: Kosmos in Stuttgart have made experiment kits for about a century. CHEM C2000 is rated 11+ and comes with test tubes, real chemicals and a lab manual of a few hundred experiments, from acids and indicators to electrochemistry. Stock comes and goes, so check before planning a birthday around it.
+      links:
+      - label: Maker’s page
+        url: https://www.thamesandkosmos.co.uk/product/chem-c2000/
+      - label: Also at homesciencetools.com
+        url: https://www.homesciencetools.com/product/thames-kosmos-chem-c2000-kit/
+      credit:
+        text: 'Image: Thames & Kosmos'
+        url: https://www.thamesandkosmos.co.uk/product/chem-c2000/
+    - id: wingspan
+      name: Wingspan
+      maker: Stonemaier Games · designed by Elizabeth Hargrave
+      field: science
+      ages: [10, 99]
+      text: Each card is a real bird with its habitat, nest, eggs, food and wingspan. Players build a sanctuary whose birds work together, and it is good enough that adults play it on their own. The box says 14+, but with an adult teaching the first game it suits keen 10-year-olds, and many players start recognising birds outside.
+      links:
+      - label: Maker’s page
+        url: https://stonemaiergames.com/games/wingspan/
+      credit:
+        text: 'Image: Stonemaier Games'
+        url: https://stonemaiergames.com/games/wingspan/
+    - id: dixit
+      name: Dixit
+      maker: Libellud · designed by Jean-Louis Roubira
+      field: words
+      ages: [8, 99]
+      text: Dreamlike illustrated cards. The storyteller gives a clue that some players, but not all, should guess. Children practise metaphor, ambiguity and reading what other people are thinking.
+      links:
+      - label: Maker’s page
+        url: https://www.libellud.com/game/dixit/
+      credit:
+        text: 'Photo: yoppy, CC BY 2.0, via Wikimedia Commons'
+        url: https://commons.wikimedia.org/wiki/File:Dixit_game_0001.jpg
+    - id: pocketoperator
+      name: Pocket Operator PO-33 K.O!
+      short: Pocket Operator
+      maker: teenage engineering
+      field: music
+      ages: [10, 99]
+      text: Calculator-sized synthesisers and samplers from teenage engineering with a 16-step sequencer. Children make beats, record their own sounds and learn rhythm, pattern and sound design on a real instrument.
+      links:
+      - label: Maker’s page
+        url: https://teenage.engineering/store/po-33
+      credit:
+        text: 'Image: teenage engineering'
+        url: https://teenage.engineering/store/po-33
+credits_note: Links were checked on 4 December 2026. Availability varies by country.
